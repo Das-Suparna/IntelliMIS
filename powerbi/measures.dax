@@ -1,0 +1,7 @@
+Revenue = SUM(sales[revenue])
+Gross Profit = SUM(sales[profit])
+Orders = DISTINCTCOUNT(sales[order_id])
+Gross Margin = DIVIDE([Gross Profit], [Revenue])
+Revenue YTD = TOTALYTD([Revenue], 'Calendar'[Date])
+Revenue LY = CALCULATE([Revenue], SAMEPERIODLASTYEAR('Calendar'[Date]))
+YoY Growth = DIVIDE([Revenue] - [Revenue LY], [Revenue LY])

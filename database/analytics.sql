@@ -1,0 +1,2 @@
+WITH monthly AS (SELECT month, SUM(revenue) AS revenue FROM sales_detail GROUP BY month), lagged AS (SELECT *, LAG(revenue) OVER (ORDER BY month) AS previous FROM monthly) SELECT *, (revenue-previous)/NULLIF(previous,0) AS mom_growth FROM lagged;
+SELECT region, product, SUM(revenue) AS revenue, DENSE_RANK() OVER(PARTITION BY region ORDER BY SUM(revenue) DESC) AS regional_rank FROM sales_detail GROUP BY region,product;
