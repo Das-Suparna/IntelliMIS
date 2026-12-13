@@ -24,7 +24,9 @@ Run `python export.py` to generate CSV and Excel. Import exports/sales.csv into 
 `python -m unittest discover -s tests`
 
 ## Scope
-This runnable first release uses Streamlit and SQLite instead of Next.js/FastAPI. Native PBIX/TWB, VBA, HR/inventory facts, PDF reports, Airflow, dbt and Snowflake are not implemented. Forecast is a simple baseline, not production forecasting. No authentication or live company data. Do not claim these unimplemented features on a resume.
+<!--
+#This runnable first release uses Streamlit and SQLite instead of Next.js/FastAPI. Native PBIX/TWB, VBA, HR/inventory facts, PDF reports, Airflow, dbt and #Snowflake are not implemented. Forecast is a simple baseline, not production forecasting. No authentication or live company data. Do not claim these unimplemented #features on a resume.
+-->
 =======
 # IntelliMIS
->>>>>>> 1e17d3c0e5a05ef5417c4c04ce50b2f8257c004f
+ 
