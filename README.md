@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ 
 # IntelliMIS
 Enterprise retail analytics and MIS reporting portfolio project. All data is synthetic; gross profit excludes overhead and is not net profit.
 
